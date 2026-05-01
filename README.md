@@ -1,2 +1,8 @@
-# TraceWord-Game
-**TraceWord Game** is a Python-based client-server word game built to practice socket programming and terminal-based interaction. It uses separate `Server.py` and `Client.py` files to demonstrate communication between a server and player, while applying basic game logic in a simple educational project.
+## Hangman-Game
+
+This project is collaborative (2 Programmers)
+
+CODE DIRECTIONS
+Python v: 3.6
+In order to run the program, run the server "python server.py [port #] [optional text file with 15 words]" and then
+the client(s) "python client.py [IP] [port]" while in the source folder.
